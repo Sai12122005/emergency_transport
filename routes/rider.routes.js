@@ -1,0 +1,8 @@
+import express from "express";
+import { requestRide } from "../controllers/rider.controller.js";
+
+const router = express.Router();
+
+router.post("/request", requestRide);
+
+export default router;

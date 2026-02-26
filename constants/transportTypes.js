@@ -1,0 +1,8 @@
+export const TRANSPORT_TYPES = {
+  AMBULANCE: "AMBULANCE",
+  BIKE: "BIKE",
+  AUTO: "AUTO",
+  TEMPO: "TEMPO",
+  BUS: "BUS",
+  BOAT: "BOAT"
+};
